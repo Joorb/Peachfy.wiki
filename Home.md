@@ -1,4 +1,4 @@
-# Bem vindo(a) a wiki do aplicativo mobile do e-commerce Virtus!
+# Bem vindo(a) a wiki do site da empresa de desnvolvimento de software Peachfy!
 
 ## Sobre o projeto
 Aplicação Desenvolvida em Flutter/Dart com o intuito de ser um e-commerce para celular.
