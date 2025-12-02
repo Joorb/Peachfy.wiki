@@ -1,19 +1,18 @@
-# Bem vindo(a) a wiki do site da empresa de desnvolvimento de software Peachfy!
+# Bem vindo(a) a wiki do site da empresa de desenvolvimento de software Peachfy!
 
 ## Sobre o projeto
-Aplicação Desenvolvida em Flutter/Dart com o intuito de ser um e-commerce para celular.
-Site Desenvolvido em HTML, CSS e Javascript com o intuito de ser um meio do cliente conhecer o trabalho da nossa empresa
+### Site Desenvolvido em HTML, CSS e Javascript com o intuito de ser um meio do cliente conhecer o trabalho da nossa empresa
 
 ## Alunos:
 
-Eduardo Kenji Oka Choji
+### Eduardo Kenji Oka Choji
 
-Isabella Alves Ferreira
+### Isabella Alves Ferreira
 
-João Lucas Pereira Maciel
+### João Lucas Pereira Maciel
 
-Jõao Roberto Piccolo Santos
+### João Roberto Piccolo Santos
 
-Leonardo dos Santos Pessanha
+### Leonardo dos Santos Pessanha
 
-Pedro Henrique Moreira Silva
+### Pedro Henrique Moreira Silva
